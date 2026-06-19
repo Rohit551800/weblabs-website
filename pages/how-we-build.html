@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How We Build — Weblabs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+
+        <nav>
+        <a href="/" class="logo">
+            <img src="/Assets/images/logo.png" alt="Weblabs Logo" class="logo-img" height="55px">
+        </a>
+        <ul class="nav-links">
+            <li class="nav-item-mega" id="whatWeDoItem">
+                <a href="#" class="nav-link-trigger" id="whatWeDoTrigger">
+                    What We Do
+                </a>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-featured">
+                            <p class="mega-heading">Featured</p>
+                            <div class="mega-card">
+                                <div class="mega-card-img">
+                                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                                    <div class="mega-card-fallback">
+                                        <span class="mega-logo">S<span>PORT</span>E</span>
+                                    </div>
+                                </div>
+                                <div class="mega-card-footer">
+                                    <p>Simplifying sports venue booking for games,<br>events, and training sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Services</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/product_development.html">Product Development</a></li>
+                                <li><a href="/pages/web_development.html">Web Development</a></li>
+                                <li><a href="/pages/digital_growth&visibility.html">Digital Growth &amp; Visibility</a></li>
+                                <li><a href="/pages/cloud_management.html">Cloud Management</a></li>
+                                <li><a href="./data_analytics.html">Data Analytics</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Products</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/sporte.html">Sport E</a></li>
+                                <li><a href="/pages/nexihibit.html">Food'Afair</a></li>
+                                <li><a href="#">Sainik Welfare</a></li>
+                                <li><a href="/pages/opsync.html">CMP</a></li>
+                                <li><a href="#">CFP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="/pages/how-we-build.html">How We Build</a></li>
+            <li><a href="/pages/industries.html">Industries</a></li>
+            <li><a href="/pages/company.html">Company</a></li>
+        </ul>
+        <div class="cta"><a href="#contact">Contact us</a></div>
+    </nav>
+
+    <!-- MEGA MENU OVERLAY -->
+    <div class="mega-overlay" id="megaOverlay"></div>
+
+    <!-- PAGE HERO -->
+    <!-- PAGE HERO -->
+    <section class="hwb-hero">
+        <div class="hwb-hero-inner">
+            <div class="hwb-hero-eyebrow reveal">How We Build</div>
+            <h1 class="reveal">A Structured Approach To<br>Building Digital Systems</h1>
+            <p class="reveal">Every solution starts with a clear understanding of the problem. We combine
+                strategic thinking, modern technology, and a focus on quality to deliver digital
+                systems that are functional, aligned, and built to last.</p>
+            <div class="hwb-hero-line reveal"></div>
+        </div>
+        <div class="hwb-hero-bg-dots"></div>
+    </section>
+
+    <!-- WHY SECTION -->
+    <section class="hwb-why">
+        <div class="hwb-why-inner container">
+            <div class="hwb-why-left reveal">
+                <h2>The Way We Work<span> Is Why <br>The Work Holds Up.</span></h2>
+            </div>
+            <div class="hwb-why-right reveal reveal-delay-1">
+                <p>Over a thousand projects delivered. Government-grade systems in active use. That kind of track record
+                    does not come from effort alone — it comes from a process that is disciplined, AI-enhanced, and
+                    built around outcomes rather than outputs.</p>
+                <p>At every stage — from the first discovery conversation to post-launch monitoring — our process is
+                    designed to make smarter decisions faster, catch problems earlier, and deliver products that
+                    continue to perform long after they go live.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIX STAGES -->
+    <section class="hwb-stages">
+        <div class="hwb-stages-inner">
+            <div class="hwb-stages-header">
+                <h2><span>Six Stages</span><br>One Loop</h2>
+            </div>
+            <div class="hwb-stages-layout">
+
+                <!-- Left: stage list -->
+                <ul class="hwb-stage-list">
+                    <li class="hwb-stage-item active" data-stage="0">
+                        <span class="hwb-stage-num">01</span> Discovery &amp; Research
+                    </li>
+                    <li class="hwb-stage-item" data-stage="1">
+                        <span class="hwb-stage-num">02</span> Design &amp; Prototyping
+                    </li>
+                    <li class="hwb-stage-item" data-stage="2">
+                        <span class="hwb-stage-num">03</span> Development &amp; Engineering
+                    </li>
+                    <li class="hwb-stage-item" data-stage="3">
+                        <span class="hwb-stage-num">04</span> Growth &amp; Marketing
+                    </li>
+                    <li class="hwb-stage-item" data-stage="4">
+                        <span class="hwb-stage-num">05</span> Analytics &amp; Optimisation
+                    </li>
+                    <li class="hwb-stage-item" data-stage="5">
+                        <span class="hwb-stage-num">06</span> Monitoring &amp; Maintenance
+                    </li>
+                </ul>
+
+                <!-- Right: stage panels -->
+                <div class="hwb-stage-panels">
+
+                    <div class="hwb-stage-panel active" data-panel="0">
+                        <div class="hwb-stage-eyebrow">Stage 01 · Discovery &amp; Research</div>
+                        <h3>We Understand The Problem<br>Before We Touch The Solution.</h3>
+                        <p>Every engagement starts with research not assumptions. We map your business goals, analyse
+                            your audience, study the competitive landscape, and identify what your users are actually
+                            looking for. AI-powered intelligence tools process search demand, behavioural patterns, and
+                            market signals at a depth and speed that shapes a brief grounded in evidence from day one.
+                        </p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>
+                                Business goal alignment and stakeholder mapping
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>
+                                <a href="#">Competitor analysis — positioning gaps, feature benchmarks, content
+                                    opportunities</a>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>
+                                Search intent and keyword demand mapping
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>
+                                User behaviour modelling and audience segmentation
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>
+                                Market signal analysis relevant to your sector and goals
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="hwb-stage-panel" data-panel="1">
+                        <div class="hwb-stage-eyebrow">Stage 02 · Design &amp; Prototyping</div>
+                        <h3>Interfaces Tested Before<br>Anything Is Built.</h3>
+                        <p>We prototype and test interfaces before a single line of code is written. Every friction
+                            point, layout decision and interaction is resolved at the design stage — where changes are
+                            measured in hours, not sprints.</p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Wireframes and user journey mapping</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>High-fidelity interactive prototypes</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Usability testing and iteration cycles</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Design system and component library creation</li>
+                        </ul>
+                    </div>
+
+                    <div class="hwb-stage-panel" data-panel="2">
+                        <div class="hwb-stage-eyebrow">Stage 03 · Development &amp; Engineering</div>
+                        <h3>Code Reviewed As It Is Written.<br>Security Built In From Line One.</h3>
+                        <p>Performance profiled throughout. Security built in from line one, not patched at the end.
+                            Every component is engineered to scale and reviewed before it ships.</p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Peer code review on every pull request</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Automated testing and CI/CD pipelines</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Security-first architecture and data handling</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Performance benchmarking throughout</li>
+                        </ul>
+                    </div>
+
+                    <div class="hwb-stage-panel" data-panel="3">
+                        <div class="hwb-stage-eyebrow">Stage 04 · Growth &amp; Marketing</div>
+                        <h3>Visibility Built On Intelligence,<br>Not Guesswork.</h3>
+                        <p>Engineered for results, not estimated toward them. We build visibility strategies on real
+                            audience intelligence and real-time performance data.</p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>SEO architecture and content strategy</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Paid acquisition strategy and execution</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Conversion rate optimisation</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Campaign performance dashboards</li>
+                        </ul>
+                    </div>
+
+                    <div class="hwb-stage-panel" data-panel="4">
+                        <div class="hwb-stage-eyebrow">Stage 05 · Analytics &amp; Optimisation</div>
+                        <h3>Performance Data Structured<br>To Make Better Decisions.</h3>
+                        <p>Performance data across your product, marketing and infrastructure, structured by intelligent
+                            systems and used to make better decisions faster.</p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Custom analytics dashboards and KPI tracking</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>A/B testing and feature experiment frameworks</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Funnel and cohort analysis</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Data pipeline architecture and reporting</li>
+                        </ul>
+                    </div>
+
+                    <div class="hwb-stage-panel" data-panel="5">
+                        <div class="hwb-stage-eyebrow">Stage 06 · Monitoring &amp; Maintenance</div>
+                        <h3>Post-Launch Is Where<br>Most Agencies Step Back.</h3>
+                        <p>We stay in — monitoring continuously and keeping your systems aligned with how your business
+                            evolves. Systems don't drift when someone is watching.</p>
+                        <div class="hwb-stage-features-label">What Happens At This Stage</div>
+                        <ul class="hwb-stage-features">
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>24/7 uptime and performance monitoring</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Security patching and dependency updates</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Incident response and root cause analysis</li>
+                            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 8 12 12 14 14" />
+                                </svg>Quarterly system health reviews</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="hwb-stats">
+        <div class="hwb-stats-inner container">
+            <div class="hwb-stat-item reveal">
+                <div class="hwb-stat-number">5 Products</div>
+                <div class="hwb-stat-label">Built And Maintained Using This Process.</div>
+            </div>
+            <div class="hwb-stat-item reveal reveal-delay-1">
+                <div class="hwb-stat-number">1,000+ Projects</div>
+                <div class="hwb-stat-label">Delivered Across Industries.</div>
+            </div>
+            <div class="hwb-stat-item reveal reveal-delay-2">
+                <div class="hwb-stat-number">Enterprise grade</div>
+                <div class="hwb-stat-label">The Standard We Build To.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="hwb-outcomes">
+        <div class="hwb-outcomes-inner container">
+            <div class="hwb-outcomes-left reveal">
+                <h2>Process Is What Makes<br><span>Outcomes Repeatable.</span></h2>
+            </div>
+            <div class="hwb-outcomes-right reveal reveal-delay-1">
+                <p>Five products across sports, government, enterprise operations, events and workforce management have
+                    shipped went through this process. When you work with Weblabs, you are not getting a one-off effort.
+                    You are getting a proven way of building, applied to your problem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="hwb-cta-banner">
+        <h2>Want To See This Process Applied To Your Product?</h2>
+        <p>Talk to our team. We will walk you through exactly how we would approach your project.</p>
+        <a href="#contact" class="hwb-cta-btn">
+            Talk to Our Team
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+        </a>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-inner container">
+            <div class="contact-left">
+                <h2 class="reveal">Talk to our <span> <br> digital &amp; AI strategy <br> experts</span></h2>
+                <p class="reveal">Let's discuss your next intelligent digital solution and how we can help your business
+                    grow.</p>
+                <div class="contact-info reveal">
+                    <a href="mailto:info@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        info@weblabsolutions.in
+                    </a>
+                    <a href="mailto:sales@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        sales@weblabsolutions.in
+                    </a>
+                    <a href="tel:+919885360007">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" />
+                        </svg>
+                        +91 98853 60007
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-field">
+                        <label>Full Name *</label>
+                        <input type="text" placeholder="Your full name" required />
+                    </div>
+                    <div class="form-field">
+                        <label>Email Address *</label>
+                        <input type="email" placeholder="you@company.com" required />
+                    </div>
+                    <div class="form-field">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+91 00000 00000" />
+                    </div>
+                    <div class="form-field">
+                        <label>I am interested in</label>
+                        <select>
+                            <option value="">Select a service</option>
+                            <option>Product Development</option>
+                            <option>Web Development</option>
+                            <option>Digital Growth &amp; Visibility</option>
+                            <option>Cloud Management</option>
+                            <option>Data Analytics</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label>Tell us about your need</label>
+                        <textarea placeholder="Describe your project or challenge..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        Send Message
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer id="company">
+        <div class="footer-inner container">
+            <div class="footer-brand footer-col">
+                <h5>About</h5>
+                <div class="footer-logo-text">
+                    <img src="/Assets/images/logo.png" alt="WEBLABS LOGO" height="50px" width="150px">
+                </div>
+                <p>Building intelligent digital systems that help businesses grow</p>
+                <address>Door No: 8-2-686/DR, Plot No: 8, Road No: 12, Banjara Hills, Hyderabad, Telangana, 500034
+                </address>
+            </div>
+            <div class="footer-col">
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="#solutions">How We Build</a></li>
+                    <li><a href="#industries">Industries</a></li>
+                    <li><a href="#company">Company</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <ul>
+                    <li><a href="mailto:info@weblabsolutions.in">Email: info@weblabsolutions.in</a></li>
+                    <li><a href="mailto:sales@weblabsolutions.in">Email: sales@weblabsolutions.in</a></li>
+                    <li><a href="tel:+919885360007">Call: +91 98853 60007</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Copyright © 2026, All rights reserved. Weblabs.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+    <!-- PASTE YOUR EXACT CONTACT + FOOTER FROM index.html HERE -->
+
+    <script>
+        // Scroll reveal
+        const revealEls = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+            });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+
+        // Six stages accordion
+        (function () {
+            const items = document.querySelectorAll('.hwb-stage-item');
+            const panels = document.querySelectorAll('.hwb-stage-panel');
+            items.forEach(item => {
+                item.addEventListener('click', () => {
+                    const idx = item.dataset.stage;
+                    items.forEach(i => i.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    item.classList.add('active');
+                    document.querySelector(`.hwb-stage-panel[data-panel="${idx}"]`).classList.add('active');
+                });
+            });
+        })();
+
+        // Mega menu + smooth scroll (paste from index.html)
+    </script>
+</body>
+
+</html>

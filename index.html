@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weblabs — Intelligent Digital Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+  <!-- NAV — outside hero, fixed at top -->
+    <nav>
+        <a href="/" class="logo">
+            <img src="/Assets/images/logo.png" alt="Weblabs Logo" class="logo-img" height="55px">
+        </a>
+        <ul class="nav-links">
+            <li class="nav-item-mega" id="whatWeDoItem">
+                <a href="#" class="nav-link-trigger" id="whatWeDoTrigger">
+                    What We Do
+                </a>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-featured">
+                            <p class="mega-heading">Featured</p>
+                            <div class="mega-card">
+                                <div class="mega-card-img">
+                                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                                    <div class="mega-card-fallback">
+                                        <span class="mega-logo">S<span>PORT</span>E</span>
+                                    </div>
+                                </div>
+                                <div class="mega-card-footer">
+                                    <p>Simplifying sports venue booking for games,<br>events, and training sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Services</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/product_development.html">Product Development</a></li>
+                                <li><a href="/pages/web_development.html">Web Development</a></li>
+                                <li><a href="/pages/digital_growth&visibility.html">Digital Growth &amp; Visibility</a></li>
+                                <li><a href="/pages/cloud_management.html">Cloud Management</a></li>
+                                <li><a href="./data_analytics.html">Data Analytics</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Products</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/sporte.html">Sport E</a></li>
+                                <li><a href="/pages/nexihibit.html">Food'Afair</a></li>
+                                <li><a href="#">Sainik Welfare</a></li>
+                                <li><a href="/pages/opsync.html">CMP</a></li>
+                                <li><a href="#">CFP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="/pages/how-we-build.html">How We Build</a></li>
+            <li><a href="/pages/industries.html">Industries</a></li>
+            <li><a href="/pages/company.html">Company</a></li>
+        </ul>
+        <div class="cta"><a href="#contact">Contact us</a></div>
+    </nav>
+
+  <!-- HERO — separate section, no nav inside -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-blur"></div>
+    <div class="hero-grid">
+      <div class="hero-tag-row tag-row1">
+        <p class="hero-headline delay1">Design</p>
+        <p class="hero-tag delay4">User-Centric, Scalable, and Visually Powerful Digital Products.</p>
+      </div>
+      <div class="divider-line"></div>
+      <div class="hero-tag-row tag-row2">
+        <p class="hero-headline delay2">Techn<span class="highlight">&lt;/&gt;</span>gy</p>
+        <p class="hero-tag delay5">AI-Driven Intelligent Systems<br>Engineered For Excellence.</p>
+      </div>
+      <div class="divider-line"></div>
+      <div class="hero-tag-row tag-row3">
+        <p class="hero-tag delay6">Data-Driven Growth Strategies Built On<br>Intelligent Analytics and Scalable
+          Execution.</p>
+        <p class="hero-headline delay3">Gro<span class="highlight">w</span>th</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-section">
+    <div class="stats-inner container">
+      <div class="stats-left reveal">
+        <h2>Trusted by Businesses Worldwide</h2>
+        <p style="margin-top:16px;">We build intelligent digital solutions that encapsulate your vision, deliver on your
+          objectives and keep your business and clients in focus at all times.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal reveal-delay-1">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Years of Industry Experience</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <div class="stat-number">1000+</div>
+          <div class="stat-label">Digital Solutions Delivered</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <div class="stat-number">250+</div>
+          <div class="stat-label">National & International Clients</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-4">
+          <div class="stat-number">99.9%</div>
+          <div class="stat-label">Customer Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-inner container">
+      <div class="section-eyebrow reveal">
+        <h2>Weblabs</h2>
+      </div>
+      <h2 class="reveal">Your Business Deserves Digital Systems That Actually Work.</h2>
+      <p class="subtitle reveal">We build for how businesses actually work.</p>
+      <div class="video-frame reveal">
+        <video width="100%" height="100%" autoplay muted loop playsinline>
+          <source src="/Assets/images/about-bg-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="about-desc reveal">
+        Weblabs combines strategy, design, engineering and intelligent workflows to build scalable digital systems that
+        perform for businesses that cannot afford to stand still.</p>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="solutions-section" id="solutions">
+    <div class="solutions-inner container">
+      <div class="solutions-left">
+        <div class="section-eyebrow reveal">
+          <h2>Solution We Build</h2>
+        </div>
+        <h2 class="reveal">Build faster.<br>Scale smarter.</h2>
+        <ul class="service-list reveal" style="margin-top:24px;">
+          <li class="service-item active" data-index="0">
+            <span>Product Development</span>
+            <div class="service-arrow"></div>
+          </li>
+          <li class="service-item" data-index="1">
+            <span>Web Development</span>
+            <div class="service-arrow"></div>
+          </li>
+          <li class="service-item" data-index="2">
+            <span>Digital Growth &amp; Visibility</span>
+            <div class="service-arrow"></div>
+          </li>
+          <li class="service-item" data-index="3">
+            <span>Cloud Management Services</span>
+            <div class="service-arrow"></div>
+          </li>
+          <li class="service-item" data-index="4">
+            <span>Data Analytics</span>
+            <div class="service-arrow"></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="solutions-right reveal reveal-delay-2">
+        <div class="solutions-desc-panel">
+          <p class="sol-desc active" data-index="0">
+            Build faster. Scan smarter. From web and mobile applications to full product lifecycles, we engineer digital
+            products that are fast, secure and built to perform long after launch.
+          </p>
+          <p class="sol-desc" data-index="1">
+            Clean, fast, and built to last. We develop websites from corporate platforms to e-commerce stores engineered
+            to perform reliably and communicate your business clearly.
+          </p>
+          <p class="sol-desc" data-index="2">
+            Visibility that is built, not waited for. SEO, content strategy and search optimisation, built on search
+            intent, audience intelligence and real-time data to drive measurable growth.
+          </p>
+          <p class="sol-desc" data-index="3">
+            Always on. Always performing. Cloud setup, deployment, monitoring and security keeping your digital products
+            scalable, responsive and protected around the clock.
+          </p>
+          <p class="sol-desc" data-index="4">
+            Data you can actually act on. Performance data across your product, marketing and infrastructure,
+            structured, clean and used to make better decisions faster.
+          </p>
+        </div>
+        <div class="solutions-img-wrap">
+          <div class="sol-img active" data-index="0">
+            <img src="/Assets/images/solution-img1.png" alt="Product Development" />
+          </div>
+          <div class="sol-img" data-index="1">
+            <img src="/Assets/images/solution-img2.png" alt="Web Development" />
+          </div>
+          <div class="sol-img" data-index="2">
+            <img src="/Assets/images/solution-img3.png" alt="Digital Growth & Visibility" />
+          </div>
+          <div class="sol-img" data-index="3">
+            <img src="/Assets/images/solution-img4.png" alt="Cloud Management Services" />
+          </div>
+          <div class="sol-img" data-index="4">
+            <img src="/Assets/images/solution-img5.png" alt="Data Analytics" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="industries-section" id="industries">
+    <div class="industries-inner container">
+
+      <div class="industries-header">
+        <div class="industries-header-left">
+          <h2 class="reveal">Your Industry. Our Expertise.</h2>
+          <p class="reveal">Weblabs works across diverse industries bringing intelligent technology,
+            modern design and outcome-focused thinking to every sector we serve.</p>
+        </div>
+        <div class="industries-header-right">
+          <svg class="network-svg" viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="20" r="4" fill="#2AB4FF" opacity="0.7" />
+            <circle cx="230" cy="45" r="3" fill="#2AB4FF" opacity="0.5" />
+            <circle cx="180" cy="70" r="3" fill="#2AB4FF" opacity="0.5" />
+            <circle cx="245" cy="90" r="4" fill="#2AB4FF" opacity="0.6" />
+            <circle cx="210" cy="130" r="3" fill="#2AB4FF" opacity="0.4" />
+            <circle cx="250" cy="160" r="4" fill="#2AB4FF" opacity="0.6" />
+            <circle cx="185" cy="195" r="3" fill="#2AB4FF" opacity="0.5" />
+            <circle cx="230" cy="220" r="3" fill="#2AB4FF" opacity="0.4" />
+            <circle cx="200" cy="255" r="4" fill="#2AB4FF" opacity="0.6" />
+            <circle cx="155" cy="100" r="3" fill="#2AB4FF" opacity="0.4" />
+            <circle cx="140" cy="195" r="3" fill="#2AB4FF" opacity="0.35" />
+            <line x1="200" y1="20" x2="230" y2="45" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="230" y1="45" x2="245" y2="90" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="245" y1="90" x2="210" y2="130" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="210" y1="130" x2="250" y2="160" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="250" y1="160" x2="230" y2="220" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="230" y1="220" x2="200" y2="255" stroke="#2AB4FF" stroke-width="0.8" opacity="0.3" />
+            <line x1="200" y1="20" x2="180" y2="70" stroke="#2AB4FF" stroke-width="0.8" opacity="0.2" />
+            <line x1="180" y1="70" x2="155" y2="100" stroke="#2AB4FF" stroke-width="0.8" opacity="0.2" />
+            <line x1="155" y1="100" x2="140" y2="195" stroke="#2AB4FF" stroke-width="0.8" opacity="0.2" />
+            <line x1="245" y1="90" x2="185" y2="195" stroke="#2AB4FF" stroke-width="0.8" opacity="0.2" />
+            <line x1="185" y1="195" x2="200" y2="255" stroke="#2AB4FF" stroke-width="0.8" opacity="0.2" />
+          </svg>
+          <div class="carousel-arrows">
+            <button class="carousel-arrow" id="indPrev" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-arrow" id="indNext" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="industries-carousel-wrap">
+        <div class="industries-track" id="industriesTrack">
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 4C24 4 14 10 14 22C14 28.627 18.477 34 24 34C29.523 34 34 28.627 34 22C34 10 24 4 24 4Z" stroke="#2AB4FF" stroke-width="1.5" fill="none" />
+                <path d="M20 22h8M24 18v8" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M16 36c0 4 3.582 8 8 8s8-4 8-8" stroke="#2AB4FF" stroke-width="1.5" fill="none" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Healthcare &amp; Pharmaceuticals</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="14" width="28" height="26" rx="2" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M17 14v-3a7 7 0 1114 0v3" stroke="#2AB4FF" stroke-width="1.5" />
+                <circle cx="24" cy="27" r="3" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M24 30v4" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Retail &amp; E-Commerce</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="16" stroke="#2AB4FF" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="6" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M24 8v10M24 30v10M8 24h10M30 24h10" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Government &amp; Public Sector</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="16" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M14 24 Q19 14 24 24 Q29 34 34 24" stroke="#2AB4FF" stroke-width="1.5" fill="none" />
+                <circle cx="14" cy="24" r="2.5" fill="#2AB4FF" />
+                <circle cx="34" cy="24" r="2.5" fill="#2AB4FF" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Sports &amp; Recreation</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="12" width="32" height="24" rx="2" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M8 20h32" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M16 8v8M32 8v8" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" />
+                <circle cx="17" cy="30" r="2" fill="#2AB4FF" />
+                <circle cx="24" cy="30" r="2" fill="#2AB4FF" />
+                <circle cx="31" cy="30" r="2" fill="#2AB4FF" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Construction &amp; Infrastructure</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 36L20 18l8 10 6-8 6 16" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="38" cy="12" r="4" stroke="#2AB4FF" stroke-width="1.5" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Events &amp; Exhibitions</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 38V18l14-10 14 10v20H10z" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M19 38v-10h10v10" stroke="#2AB4FF" stroke-width="1.5" />
+                <path d="M15 22h4M29 22h4M15 28h4M29 28h4" stroke="#2AB4FF" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Education &amp; Training</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+          <div class="industry-card">
+            <div class="industry-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 20c0-6.627 5.373-12 12-12s12 5.373 12 12c0 8-12 20-12 20S12 28 12 20z" stroke="#2AB4FF" stroke-width="1.5" />
+                <circle cx="24" cy="20" r="4" stroke="#2AB4FF" stroke-width="1.5" />
+              </svg>
+            </div>
+            <div class="industry-card-body">
+              <h4>Hospitality &amp; Tourism</h4>
+              <p>Secure, compliant and accessible digital systems built to government-grade standards.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:48px;">
+        <a href="#contact" class="know-more-btn reveal">
+          Know More
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M7 17L17 7M17 7H7M17 7v10" stroke="white" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+<!-- ══ PRODUCTS SECTION ══ -->
+
+<section class="products-section" id="products">
+    <div class="products-inner container">
+
+        <!-- Header -->
+        <div class="products-header reveal">
+            <h2>Built By Us. Trusted By Real Businesses.</h2>
+            <p>Five live products across sports, enterprise operations, events, workforce
+                management and government built, maintained and used every day.</p>
+        </div>
+
+        <!-- Tab Bar -->
+        <div class="products-tabs reveal">
+            <button class="prod-tab active" data-tab="0">Sports &amp; Recreation</button>
+            <button class="prod-tab" data-tab="1">Media &amp; Entertainment</button>
+            <button class="prod-tab" data-tab="2">Government &amp; Public Sector</button>
+            <button class="prod-tab" data-tab="3">Manufacturing &amp; Industrial</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="products-panels">
+
+            <!-- Panel 0: SportE -->
+            <div class="product-panel active" data-panel="0">
+                <div class="product-panel-img prod-1">
+                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                    <div class="prod-img-fallback">
+                        <span class="prod-logo-styled">S<span>PORT</span>E</span>
+                    </div>
+                </div>
+                <div class="product-panel-info">
+                    <h3>SportE</h3>
+                    <p>Simplifying sports venue booking for games, events, and training sessions.</p>
+                    <a href="/pages/sporte.html" class="prod-know-more">
+                        Know More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Panel 1: Nexhibit -->
+            <div class="product-panel" data-panel="1">
+                <div class="product-panel-img prod-2">
+                    <img src="/Assets/images/product-2over.png" alt="Nexhibit"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                    <div class="prod-img-fallback" style="background:linear-gradient(135deg,#0d1f2d,#1a3a5c);">
+                        <span class="prod-logo-styled" style="color:#2AB4FF;">NEXHI<span style="color:#fff;">BIT</span></span>
+                    </div>
+                </div>
+                <div class="product-panel-info">
+                    <h3>Opsync</h3>
+                    <p>Multi-site operational intelligence for large-scale field-driven organisation</p>
+                    <a href="#" class="prod-know-more">
+                        Know More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-panel" data-panel="2">
+              <div class="product-panel-img prod-2">
+                <img src="" alt="GovDesk"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="prod-img-fallback" style="background:linear-gradient(135deg,#001530,#003a6e);">
+                        <span class="prod-logo-styled" style="color:#D8EFFB;">GOV<span style="color:#2AB4FF;">DESK</span></span>
+                    </div>
+                </div>
+                <div class="product-panel-info">
+                    <h3>Mana Sainik</h3>
+                    <p>Government-grade welfare and benifits management platform for state Sailik Boards
+                    </p>
+                    <a href="/pages/dashboard.html" class="prod-know-more" target="_blank">
+                      Know More
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                          </svg>
+                    </a>
+                  </div>
+                </div>
+                <!-- Panel 3: FactoryOS -->
+            <div class="product-panel" data-panel="3">
+                <div class="product-panel-img prod-2">
+                    <img src="/Assets/images/product-2over.png" alt="FactoryOS"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                    <div class="prod-img-fallback" style="background:linear-gradient(135deg,#1a1a2e,#2d2d44);">
+                        <span class="prod-logo-styled" style="color:#fff;">FACTORY<span style="color:#2AB4FF;">OS</span></span>
+                    </div>
+                </div>
+                <div class="product-panel-info">
+                    <h3>Nexhibit</h3>
+                    <p>A complete digital platform for expo organisers from registration to exhibitor connections</p>
+                    <a href="#" class="prod-know-more">
+                        Know More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+  <!-- HOW WE BUILD -->
+  <section class="how-section" id="how">
+    <div class="how-inner container">
+      <div class="how-header">
+        <h2 class="reveal">How We Build</h2>
+        <p class="reveal">From the first discovery conversation to post-launch monitoring, an intelligent, end-to-end
+          process designed to catch problems early and deliver products that perform long after they go live.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-card reveal">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D8EFFB" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <div class="process-num" style="color:rgba(216,239,251,0.6);">01</div>
+          <h4>Discovery &amp; Research</h4>
+          <p>We map your goals, analyse your audience and identify what users are actually looking for, before a single line is written or designed.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-1">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0070AD" />
+                  <stop offset="100%" stop-color="#2AB4FF" />
+                </linearGradient>
+              </defs>
+              <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" stroke="url(#g1)" />
+            </svg>
+          </div>
+          <div class="process-num">02</div>
+          <h4>Design &amp; Prototyping</h4>
+          <p>Interfaces prototyped and tested before anything is built, resolving friction points at the design stage, where changes cost time, not money.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-2">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <defs>
+                <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0070AD" />
+                  <stop offset="100%" stop-color="#2AB4FF" />
+                </linearGradient>
+              </defs>
+              <polyline points="16 18 22 12 16 6" stroke="url(#g2)" />
+              <polyline points="8 6 2 12 8 18" stroke="url(#g2)" />
+            </svg>
+          </div>
+          <div class="process-num">03</div>
+          <h4>Development &amp; Engineering</h4>
+          <p>Code reviewed as it is written. Performance profiled throughout. Security built in from line one, not patched at the end.</p>
+        </div>
+        <div class="process-card reveal">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <defs>
+                <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0070AD" />
+                  <stop offset="100%" stop-color="#2AB4FF" />
+                </linearGradient>
+              </defs>
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="url(#g3)" />
+            </svg>
+          </div>
+          <div class="process-num">04</div>
+          <h4>Growth &amp; Marketing</h4>
+          <p>Visibility built on audience intelligence and real-time performance data, engineered for results, not estimated toward them.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-1">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <defs>
+                <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0070AD" />
+                  <stop offset="100%" stop-color="#2AB4FF" />
+                </linearGradient>
+              </defs>
+              <line x1="18" y1="20" x2="18" y2="10" stroke="url(#g4)" />
+              <line x1="12" y1="20" x2="12" y2="4" stroke="url(#g4)" />
+              <line x1="6" y1="20" x2="6" y2="14" stroke="url(#g4)" />
+            </svg>
+          </div>
+          <div class="process-num">05</div>
+          <h4>Analytics &amp; Optimisation</h4>
+          <p>Performance data across your product, marketing and infrastructure, structured by intelligent systems and used to make better decisions faster.</p>
+        </div>
+        <div class="process-card reveal reveal-delay-2">
+          <div class="process-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <defs>
+                <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0070AD" />
+                  <stop offset="100%" stop-color="#2AB4FF" />
+                </linearGradient>
+              </defs>
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="url(#g5)" />
+            </svg>
+          </div>
+          <div class="process-num">06</div>
+          <h4>Monitoring &amp; Maintenance</h4>
+          <p>Post-launch is where most agencies step back. We stay in, monitoring continuously and keeping your systems aligned with how your business evolves.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="#contact" class="know-more-btn reveal">
+          Know More
+          <svg width="18" height="18" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="white" stroke-width="2" fill="none" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <div class="clients-section">
+    <div class="clients-inner container">
+      <h2 class="reveal">Companies That Trust Us to Deliver.</h2>
+      <div class="clients-row client-row1">
+        <div class="client-logo-box"><img src="/Assets/images/client-img1.png" alt="Aurobindo" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img2.png" alt="Voltas" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img3.png" alt="Eugia" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img4.png" alt="Food A'Fair" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img5.png" alt="HiPlex" /></div>
+      </div>
+      <div class="clients-divider"></div>
+      <div class="clients-row client-row2">
+        <div class="client-logo-box"><img src="/Assets/images/client-img6.png" alt="Sainik Welfare AP" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img7.png" alt="Universal MEP" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img8.png" alt="Gopichane Academy" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img9.png" alt="Sainik Welfare Telangana" /></div>
+        <div class="client-logo-box"><img src="/Assets/images/client-img10.png" alt="KSports" /></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner container">
+      <div class="contact-left">
+        <h2 class="reveal">Talk to our <span> <br> digital &amp; AI strategy <br> experts</span></h2>
+        <p class="reveal">Let's discuss your next intelligent digital solution and how we can help your business grow.</p>
+        <div class="contact-info reveal">
+          <a href="mailto:info@weblabsolutions.in">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            info@weblabsolutions.in
+          </a>
+          <a href="mailto:sales@weblabsolutions.in">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            sales@weblabsolutions.in
+          </a>
+          <a href="tel:+919885360007">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" />
+            </svg>
+            +91 98853 60007
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-field">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your full name" required />
+          </div>
+          <div class="form-field">
+            <label>Email Address *</label>
+            <input type="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-field">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 00000 00000" />
+          </div>
+          <div class="form-field">
+            <label>I am interested in</label>
+            <select>
+              <option value="">Select a service</option>
+              <option>Product Development</option>
+              <option>Web Development</option>
+              <option>Digital Growth &amp; Visibility</option>
+              <option>Cloud Management</option>
+              <option>Data Analytics</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Tell us about your need</label>
+            <textarea placeholder="Describe your project or challenge..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="company">
+    <div class="footer-inner container">
+      <div class="footer-brand footer-col">
+        <h5>About</h5>
+        <div class="footer-logo-text">
+          <img src="/Assets/images/logo.png" alt="WEBLABS LOGO" height="50px" width="150px">
+        </div>
+        <p>Building intelligent digital systems that help businesses grow</p>
+        <address>Door No: 8-2-686/DR, Plot No: 8, Road No: 12, Banjara Hills, Hyderabad, Telangana, 500034</address>
+      </div>
+      <div class="footer-col">
+        <h5>Menu</h5>
+        <ul>
+          <li><a href="#solutions">How We Build</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#company">Company</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:info@weblabsolutions.in">Email: info@weblabsolutions.in</a></li>
+          <li><a href="mailto:sales@weblabsolutions.in">Email: sales@weblabsolutions.in</a></li>
+          <li><a href="tel:+919885360007">Call: +91 98853 60007</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>Copyright © 2026, All rights reserved. Weblabs.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('.form-submit');
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = '#1a8a4a';
+      setTimeout(() => {
+        btn.innerHTML = 'Send Message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>';
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Solutions interactive accordion
+    const serviceItems = document.querySelectorAll('.service-item');
+    const solDescs = document.querySelectorAll('.sol-desc');
+    const solImgs = document.querySelectorAll('.sol-img');
+
+    serviceItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const idx = item.dataset.index;
+        serviceItems.forEach(i => i.classList.remove('active'));
+        solDescs.forEach(d => d.classList.remove('active'));
+        solImgs.forEach(img => img.classList.remove('active'));
+        item.classList.add('active');
+        document.querySelector(`.sol-desc[data-index="${idx}"]`).classList.add('active');
+        document.querySelector(`.sol-img[data-index="${idx}"]`).classList.add('active');
+      });
+    });
+
+    // Industries carousel
+    (function () {
+      const track = document.getElementById('industriesTrack');
+      const prevBtn = document.getElementById('indPrev');
+      const nextBtn = document.getElementById('indNext');
+      if (!track || !prevBtn || !nextBtn) return;
+
+      let currentIndex = 0;
+
+      function getVisibleCount() {
+        const w = window.innerWidth;
+        if (w < 480) return 1;
+        if (w < 768) return 2;
+        if (w < 1100) return 3;
+        return 4;
+      }
+
+      function getCardWidth() {
+        const card = track.querySelector('.industry-card');
+        if (!card) return 0;
+        return card.offsetWidth + 20;
+      }
+
+      function totalCards() {
+        return track.querySelectorAll('.industry-card').length;
+      }
+
+      function maxIndex() {
+        return Math.max(0, totalCards() - getVisibleCount());
+      }
+
+      function goTo(index) {
+        currentIndex = Math.max(0, Math.min(index, maxIndex()));
+        track.style.transform = `translateX(-${currentIndex * getCardWidth()}px)`;
+        prevBtn.style.opacity = currentIndex === 0 ? '0.4' : '1';
+        nextBtn.style.opacity = currentIndex >= maxIndex() ? '0.4' : '1';
+      }
+
+      prevBtn.addEventListener('click', () => goTo(currentIndex - 1));
+      nextBtn.addEventListener('click', () => goTo(currentIndex + 1));
+      window.addEventListener('resize', () => goTo(currentIndex));
+
+      let startX = 0, isDragging = false;
+      track.addEventListener('mousedown', e => { isDragging = true; startX = e.clientX; });
+      window.addEventListener('mouseup', e => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = startX - e.clientX;
+        if (diff > 50) goTo(currentIndex + 1);
+        if (diff < -50) goTo(currentIndex - 1);
+      });
+
+      goTo(0);
+    })();
+
+    // Products tab switcher
+    (function () {
+      const tabs = document.querySelectorAll('.prod-tab');
+      const panels = document.querySelectorAll('.product-panel');
+      if (!tabs.length) return;
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const idx = tab.dataset.tab;
+          tabs.forEach(t => t.classList.remove('active'));
+          panels.forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.querySelector(`.product-panel[data-panel="${idx}"]`).classList.add('active');
+        });
+      });
+    })();
+
+    // Mega Menu toggle
+    (function () {
+      const trigger = document.getElementById('whatWeDoTrigger');
+      const menu = document.getElementById('megaMenu');
+      const item = document.getElementById('whatWeDoItem');
+      if (!trigger || !menu) return;
+
+      const overlay = document.createElement('div');
+      overlay.className = 'mega-overlay';
+      document.body.appendChild(overlay);
+
+      function openMenu() {
+        menu.classList.add('open');
+        item.classList.add('open');
+        overlay.classList.add('open');
+      }
+      function closeMenu() {
+        menu.classList.remove('open');
+        item.classList.remove('open');
+        overlay.classList.remove('open');
+      }
+
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        menu.classList.contains('open') ? closeMenu() : openMenu();
+      });
+
+      overlay.addEventListener('click', closeMenu);
+
+      menu.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', closeMenu);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportE — Weblabs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/sporte-styles.css">
+</head>
+
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav>
+        <a href="/" class="logo">
+            <img src="/Assets/images/logo.png" alt="Weblabs Logo" class="logo-img" height="55px">
+        </a>
+        <ul class="nav-links">
+            <li class="nav-item-mega" id="whatWeDoItem">
+                <a href="#" class="nav-link-trigger" id="whatWeDoTrigger">
+                    What We Do
+                </a>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-featured">
+                            <p class="mega-heading">Featured</p>
+                            <div class="mega-card">
+                                <div class="mega-card-img">
+                                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                                    <div class="mega-card-fallback">
+                                        <span class="mega-logo">S<span>PORT</span>E</span>
+                                    </div>
+                                </div>
+                                <div class="mega-card-footer">
+                                    <p>Simplifying sports venue booking for games,<br>events, and training sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Services</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/product_development.html">Product Development</a></li>
+                                <li><a href="/pages/web_development.html">Web Development</a></li>
+                                <li><a href="/pages/digital_growth&visibility.html">Digital Growth &amp; Visibility</a></li>
+                                <li><a href="/pages/cloud_management.html">Cloud Management</a></li>
+                                <li><a href="./data_analytics.html">Data Analytics</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Products</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/sporte.html">Sport E</a></li>
+                                <li><a href="/pages/nexihibit.html">Food'Afair</a></li>
+                                <li><a href="#">Sainik Welfare</a></li>
+                                <li><a href="/pages/opsync.html">CMP</a></li>
+                                <li><a href="#">CFP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="/pages/how-we-build.html">How We Build</a></li>
+            <li><a href="/pages/industries.html">Industries</a></li>
+            <li><a href="/pages/company.html">Company</a></li>
+        </ul>
+        <div class="cta"><a href="#contact">Contact us</a></div>
+    </nav>
+    <div class="mega-overlay" id="megaOverlay"></div>
+
+    <!-- ══ HERO ══ -->
+    <section class="hwb-hero">
+        <div class="hwb-hero-inner">
+            <span class="hwb-hero-eyebrow">Sport E</span>
+            <h1>A Digital Platform Built For<br>Sports Organisations</h1>
+            <p>SportE brings structure to sports management, giving academies, clubs, and federations a centralised platform to manage athletes, schedules, performance, and communication efficiently.</p>
+            <a href="#contact" class="sp-hero-btn">Request A Demo</a>
+        </div>
+    </section>
+
+    <!-- ══ DASHBOARD MOCKUP ══ -->
+    <section class="sp-mockup">
+        <div class="sp-mockup-inner container">
+            <div class="sp-mockup-img reveal">
+                <div class="sp-mockup-placeholder">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    <span><img src="/Assets/images/sporte-hero.png" alt="SportE Dashboard"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ BRAND STRIP ══ -->
+    <section class="sp-brand-strip">
+        <div class="sp-brand-inner container">
+            <div class="sp-brand-logo reveal">
+                <!-- SportE Logo styled text -->
+                <div class="sp-logo-text">
+                    <span class="sp-logo-s">S</span><span class="sp-logo-porte">PORT</span><span class="sp-logo-e">E</span>
+                </div>
+            </div>
+            <p class="sp-brand-desc reveal reveal-delay-1">SportE is a white label booking platform built for sports facilities, academies and clubs. Players book directly through your branded app or website while you manage slots, payments and operations from one dashboard.</p>
+        </div>
+    </section>
+
+    <!-- ══ FEATURES SECTION — inline expandable ══ -->
+    <section class="sp-features-section" id="sp-features">
+        <div class="sp-features-wrap container">
+
+            <!-- ── Feature Cards Row (clickable triggers) ── -->
+            <div class="sp-feat-triggers">
+
+                <div class="sp-feat-trigger active" data-target="feat-business-insights">
+                    <div class="sp-feat-trigger-text">
+                        <h3>Business<br>Insights</h3>
+                        <p>Track peak hours, bookings and revenue from a single dashboard.</p>
+                    </div>
+                    <div class="sp-feat-trigger-img">
+                        <img src="/Assets/images/Screenshot 2026-06-19 143527.png" alt="SportE App">
+
+                    </div>
+                    <span class="sp-feat-toggle-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- ── Expandable Panels ── -->
+            <div class="sp-feat-panels">
+
+                <!-- Panel: Business Insights — expanded by default -->
+                <div class="sp-feat-panel active" id="feat-business-insights">
+                    <div class="sp-feat-panel-inner">
+
+                        <!-- Block 1: Branded App -->
+                        <div class="spf-inline-block spf-inline--green-light">
+                            <div class="spf-inline-text">
+                                <h4>Branded App &amp; Website</h4>
+                                <p>Fully white-labelled under the facility's own identity</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <img src="/Assets/images/sportebg1.png" alt="Branded App">
+                            </div>
+                        </div>
+                        
+                        <!-- Block 2: Real-Time Slot -->
+                        <div class="spf-inline-block spf-inline--green-light">
+                            <div class="spf-inline-text">
+                                <h4>Real-Time Slot Availability &amp; Booking</h4>
+                                <p>No double bookings, No manual scheduling</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/sporte-slot-booking.png" alt="Slot Booking"> -->
+                                <img src="/Assets/images/sportebg2.png" alt="Branded App">
+                            </div>
+                        </div>
+                        
+                        <!-- Block 3: Flexible Booking -->
+                        <div class="spf-inline-block spf-inline--green-mid">
+                            <div class="spf-inline-text">
+                                <h4>Flexible Booking Types</h4>
+                                <p>Individual sessions, bulk bookings, memberships, custom pricing</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/sporte-booking-types.png" alt="Booking Types"> -->
+                                <img src="/Assets/images/sportebg3.png" alt="Branded App">
+                                
+                            </div>
+                        </div>
+                        
+                        <!-- Block 4: Venue Dashboard -->
+                        <div class="spf-inline-block spf-inline--green-dark">
+                            <div class="spf-inline-text">
+                                <h4>Venue Management Dashboard</h4>
+                                <p>Live availability, bookings, revenue and performance in one place</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/sporte-dashboard-mgmt.png" alt="Venue Dashboard"> -->
+                                <img src="/Assets/images/sporte-bg-img.png" alt="Branded App">
+                            </div>
+                        </div>
+                        
+                        <!-- Block 5: Operational Insights -->
+                        <div class="spf-inline-block spf-inline--green-deeper">
+                            <div class="spf-inline-text">
+                                <h4>Operational Insights</h4>
+                                <p>Peak booking windows, repeat user patterns and unused revenue opportunities identified automatically</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/sporte-insights.png" alt="Operational Insights"> -->
+                                <img src="/Assets/images/sportebg5.png" alt="Branded App">
+                            </div>
+                        </div>
+                        
+                        <!-- Block 6: Customer Profiles -->
+                        <div class="spf-inline-block spf-inline--green-darkest">
+                            <div class="spf-inline-text">
+                                <h4>Customer Profiles &amp; Booking History</h4>
+                                <p>Building a loyal, repeat customer base</p>
+                            </div>
+                            <div class="spf-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/sporte-profiles.png" alt="Customer Profiles"> -->
+                                <img src="/Assets/images/sportebg6.png" alt="Branded App">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ SPORTE IDEAL FOR (stadium bg) ══ -->
+    <section class="sp-ideal">
+        <div class="sp-ideal-overlay"></div>
+        <div class="sp-ideal-inner container">
+
+            <h2 class="sp-ideal-title reveal">SportE Ideal For</h2>
+
+            <div class="sp-ideal-grid">
+
+                <div class="sp-ideal-card reveal">
+                    <div class="sp-ideal-img">
+                        <img src="/Assets/images/sporte-img1.png" alt="Sports Turfs">
+                    </div>
+                    <p>Sports Turfs</p>
+                </div>
+                
+                <div class="sp-ideal-card reveal reveal-delay-1">
+                    <div class="sp-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/badminton-tennis.jpg" alt="Badminton And Tennis Clubs"> -->
+                        <img src="/Assets/images/sporte-img2.png" alt="Sports Turfs">
+                    </div>
+                    <p>Badminton And Tennis Clubs</p>
+                </div>
+                
+                <div class="sp-ideal-card reveal">
+                    <div class="sp-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/cricket-academy.jpg" alt="Cricket Academies"> -->
+                        <img src="/Assets/images/sporte-img3.png" alt="Sports Turfs">
+                    </div>
+                    <p>Cricket Academies</p>
+                </div>
+                
+                <div class="sp-ideal-card reveal reveal-delay-1">
+                    <div class="sp-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/multi-sport.jpg" alt="Multi-Sport Complexes"> -->
+                        <img src="/Assets/images/sporte-img4.png" alt="Sports Turfs">
+                    </div>
+                    <p>Multi-Sport Complexes</p>
+                </div>
+                
+                <div class="sp-ideal-card reveal">
+                    <div class="sp-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/indoor-arena.jpg" alt="Indoor Sports Arenas"> -->
+                        <img src="/Assets/images/sporte-img5.png" alt="Sports Turfs">
+                    </div>
+                    <p>Indoor Sports Arenas</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA STRIP ══ -->
+    <div class="sp-cta-strip">
+        <div class="sp-cta-inner reveal">
+            <h3>Simplify Your Sports Facility Operations.</h3>
+            <p>See how SportE works for your business.</p>
+            <a href="#contact" class="sp-cta-btn">Request A Demo</a>
+        </div>
+    </div>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="contact-section" id="contact">
+        <div class="contact-inner container">
+            <div class="contact-left">
+                <h2 class="reveal">Talk to our digital &amp; AI strategy experts</h2>
+                <p class="reveal">Let's discuss your next intelligent digital solution and how we can help your business grow.</p>
+                <div class="contact-info reveal">
+                    <a href="mailto:info@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@weblabsolutions.in
+                    </a>
+                    <a href="mailto:sales@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        sales@weblabsolutions.in
+                    </a>
+                    <a href="tel:+919885360007">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+                        +91 98853 60007
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-field"><label>Full Name *</label><input type="text" placeholder="Your full name" required /></div>
+                    <div class="form-field"><label>Email Address *</label><input type="email" placeholder="you@company.com" required /></div>
+                    <div class="form-field"><label>Phone Number</label><input type="tel" placeholder="+91 00000 00000" /></div>
+                    <div class="form-field">
+                        <label>I am interested in</label>
+                        <select>
+                            <option value="">Select a service</option>
+                            <option>Product Development</option>
+                            <option>Web Development</option>
+                            <option>Digital Growth &amp; Visibility</option>
+                            <option>Cloud Management</option>
+                            <option>Data Analytics</option>
+                        </select>
+                    </div>
+                    <div class="form-field"><label>Tell us about your need</label><textarea placeholder="Describe your project or challenge..."></textarea></div>
+                    <button type="submit" class="form-submit">
+                        Send Message
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="footer-inner container">
+            <div class="footer-brand footer-col">
+                <h5>About</h5>
+                <div class="footer-logo-text"><img src="/Assets/images/logo.png" alt="WEBLABS LOGO" height="50px" width="150px"></div>
+                <p>Building intelligent digital systems that help businesses grow</p>
+                <address>Door No: 8-2-686/DR, Plot No: 8, Road No: 12, Banjara Hills, Hyderabad, Telangana, 500034</address>
+            </div>
+            <div class="footer-col">
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="/pages/how-we-build.html">How We Build</a></li>
+                    <li><a href="/pages/industries.html">Industries</a></li>
+                    <li><a href="/pages/company.html">Company</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <ul>
+                    <li><a href="mailto:info@weblabsolutions.in">Email: info@weblabsolutions.in</a></li>
+                    <li><a href="mailto:sales@weblabsolutions.in">Email: sales@weblabsolutions.in</a></li>
+                    <li><a href="tel:+919885360007">Call: +91 98853 60007</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Copyright © 2026, All rights reserved. Weblabs.</p>
+            <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Sitemap</a></div>
+        </div>
+    </footer>
+
+    <script>
+        // ── Reveal on Scroll ──
+        const revealEls = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+            });
+        }, { threshold: 0.1 });
+        revealEls.forEach(el => revealObserver.observe(el));
+
+        // ── Mega Menu ──
+        const trigger = document.getElementById('whatWeDoTrigger');
+        const megaMenu = document.getElementById('megaMenu');
+        const megaItem = document.getElementById('whatWeDoItem');
+        const overlay  = document.getElementById('megaOverlay');
+        function openMega()  { megaItem.classList.add('open'); megaMenu.classList.add('open'); overlay.classList.add('open'); }
+        function closeMega() { megaItem.classList.remove('open'); megaMenu.classList.remove('open'); overlay.classList.remove('open'); }
+        trigger.addEventListener('click', e => { e.preventDefault(); megaItem.classList.contains('open') ? closeMega() : openMega(); });
+        overlay.addEventListener('click', closeMega);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMega(); });
+
+        // ── Feature Panel Toggle ──
+        document.querySelectorAll('.sp-feat-trigger').forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const targetId = trigger.dataset.target;
+                const panel    = document.getElementById(targetId);
+                const isActive = trigger.classList.contains('active');
+
+                // Close all
+                document.querySelectorAll('.sp-feat-trigger').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.sp-feat-panel').forEach(p => p.classList.remove('active'));
+
+                // Open clicked (toggle — if was already open, stays closed)
+                if (!isActive) {
+                    trigger.classList.add('active');
+                    panel.classList.add('active');
+                    // Smooth scroll to panel
+                    setTimeout(() => {
+                        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 50);
+                }
+            });
+        });
+
+        // ── Contact Form ──
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('.form-submit');
+            btn.innerHTML = 'Message Sent ✓'; btn.style.background = '#28a745'; btn.disabled = true;
+            setTimeout(() => { btn.innerHTML = `Send Message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>`; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
+        }
+    </script>
+</body>
+</html>

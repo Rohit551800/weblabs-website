@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexhibit — Weblabs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/nexhibit-styles.css">
+</head>
+
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav>
+        <a href="/" class="logo">
+            <img src="/Assets/images/logo.png" alt="Weblabs Logo" class="logo-img" height="55px">
+        </a>
+        <ul class="nav-links">
+            <li class="nav-item-mega" id="whatWeDoItem">
+                <a href="#" class="nav-link-trigger" id="whatWeDoTrigger">
+                    What We Do
+                </a>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-featured">
+                            <p class="mega-heading">Featured</p>
+                            <div class="mega-card">
+                                <div class="mega-card-img">
+                                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                                    <div class="mega-card-fallback">
+                                        <span class="mega-logo">S<span>PORT</span>E</span>
+                                    </div>
+                                </div>
+                                <div class="mega-card-footer">
+                                    <p>Simplifying sports venue booking for games,<br>events, and training sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Services</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/product_development.html">Product Development</a></li>
+                                <li><a href="/pages/web_development.html">Web Development</a></li>
+                                <li><a href="/pages/digital_growth&visibility.html">Digital Growth &amp; Visibility</a></li>
+                                <li><a href="/pages/cloud_management.html">Cloud Management</a></li>
+                                <li><a href="./data_analytics.html">Data Analytics</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Products</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/sporte.html">Sport E</a></li>
+                                <li><a href="/pages/nexihibit.html">Food'Afair</a></li>
+                                <li><a href="#">Sainik Welfare</a></li>
+                                <li><a href="/pages/opsync.html">CMP</a></li>
+                                <li><a href="#">CFP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="/pages/how-we-build.html">How We Build</a></li>
+            <li><a href="/pages/industries.html">Industries</a></li>
+            <li><a href="/pages/company.html">Company</a></li>
+        </ul>
+        <div class="cta"><a href="#contact">Contact us</a></div>
+    </nav>
+    <div class="mega-overlay" id="megaOverlay"></div>
+
+    <!-- ══ HERO ══ -->
+    <section class="hwb-hero">
+        <div class="hwb-hero-inner">
+            <span class="hwb-hero-eyebrow">Nexhibit</span>
+            <h1>Smarter Event &amp; Exhibition<br>Management</h1>
+            <p>Nexhibit simplifies the complexity of running exhibitions and events, from exhibitor registrations and floor planning to visitor engagement and post-event reporting, all in one platform.</p>
+            <a href="#contact" class="sp-hero-btn">Request A Demo</a>
+        </div>
+    </section>
+
+    <!-- ══ HERO MOCKUP ══ -->
+    <section class="nex-mockup">
+        <div class="nex-mockup-inner container">
+            <div class="nex-mockup-img reveal">
+                <img class="nex-mockup-bg" src="/Assets/images/nexihibit-hero.png" alt="Nexhibit running a trade convention">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ BRAND STRIP ══ -->
+    <section class="nex-brand-strip">
+        <div class="nex-brand-inner container">
+            <div class="nex-brand-logo reveal">
+                <div class="nex-logo-text">Nexhibit</div>
+            </div>
+            <p class="nex-brand-desc reveal reveal-delay-1">A white-label event and exhibition management platform that gives every organiser, exhibitor and visitor exactly what they need, under your brand.</p>
+        </div>
+    </section>
+
+    <!-- ══ FOR ORGANISERS / EXHIBITORS / VISITORS ══ -->
+    <section class="nex-layers">
+        <div class="nex-layers-inner container">
+            <div class="nex-layers-grid">
+
+                <div class="nex-layer-card reveal">
+                    <h4>For Event Organisers</h4>
+                    <p>A fully branded platform, registration, badge generation, exhibitor management and live analytics, all in one place.</p>
+                </div>
+
+                <div class="nex-layer-card reveal reveal-delay-1">
+                    <h4>For Exhibitors</h4>
+                    <p>A live digital profile, structured meeting scheduling and lead capture, no more chasing business cards after the event.</p>
+                </div>
+
+                <div class="nex-layer-card reveal reveal-delay-2">
+                    <h4>For Visitors</h4>
+                    <p>Browse exhibitors, book meetings and access the event agenda, from any device, before the event starts.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ KEY CAPABILITIES — stacked-card expandable ══ -->
+    <section class="nex-capabilities" id="nex-capabilities">
+        <div class="nex-cap-wrap container">
+
+            <div class="nex-cap-header reveal">
+                <h2>Everything Your Event Needs<br>In One Platform.</h2>
+                <p>Simple workflow. Powerful results.</p>
+            </div>
+
+            <div class="nex-cap-stack">
+                <div class="nex-cap-stack-layer"></div>
+                <div class="nex-cap-stack-layer"></div>
+                <div class="nex-cap-stack-layer"></div>
+
+                <div class="nex-cap-triggers">
+                    <div class="nex-cap-trigger" data-target="cap-structured-lead-capture">
+                        <div class="nex-cap-trigger-text">
+                            <h3>Structured Lead Capture</h3>
+                            <p>Exhibitors capture every visitor interaction, structured, not scattered.</p>
+                        </div>
+                        <div class="nex-cap-trigger-img">
+                            <img src="/Assets/images/Screenshot 2026-06-19 153216.png" alt="Structured Lead Capture">
+                        </div>
+                        <span class="nex-cap-toggle-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expandable panel -->
+            <div class="nex-cap-panels">
+                <div class="nex-cap-panel" id="cap-structured-lead-capture">
+                    <div class="nex-cap-panel-inner">
+
+                        <!-- Block 1: Your Brand, Not Ours -->
+                        <div class="nex-inline-block nex-inline--red-lightest">
+                            <div class="nex-inline-text">
+                                <h4>Your Brand, Not Ours</h4>
+                                <p>Fully white-labelled, attendees experience your event identity, not Nexhibit.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 143527.png" alt="Any Scale Event" >
+                            </div>
+                        </div>
+
+                        <!-- Block 2: Digital Badges, No Queues -->
+                        <div class="nex-inline-block nex-inline--red-light">
+                            <div class="nex-inline-text">
+                                <h4>Digital Badges, No Queues</h4>
+                                <p>Instant QR badge generation, no printing, no entry delays.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 143527.png" alt="Any Scale Event">
+                            </div>
+                        </div>
+                        
+                        <!-- Block 3: Meetings Before Doors Open -->
+                        <div class="nex-inline-block nex-inline--red-mid">
+                            <div class="nex-inline-text">
+                                <h4>Meetings Before Doors Open</h4>
+                                <p>Visitors book exhibitor meetings before and during the event.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 143527.png" alt="Any Scale Event">
+                            </div>
+                        </div>
+
+                        <!-- Block 4: Live Event Intelligence -->
+                        <div class="nex-inline-block nex-inline--red-dark">
+                            <div class="nex-inline-text">
+                                <h4>Live Event Intelligence</h4>
+                                <p>Real-time attendance and footfall data across every hall.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 143527.png" alt="Any Scale Event">
+                            </div>
+                        </div>
+
+                        <!-- Block 5: Structured Lead Capture -->
+                        <div class="nex-inline-block nex-inline--red-deeper">
+                            <div class="nex-inline-text">
+                                <h4>Structured Lead Capture</h4>
+                                <p>Exhibitors capture every visitor interaction, structured, not scattered.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 153216.png" alt="Any Scale Event">
+                            </div>
+                        </div>
+
+                        <!-- Block 6: Any Scale Event -->
+                        <div class="nex-inline-block nex-inline--red-darkest">
+                            <div class="nex-inline-text">
+                                <h4>Any Scale Event</h4>
+                                <p>From 50 exhibitors to large multi-hall conventions with thousands of attendees.</p>
+                            </div>
+                            <div class="nex-inline-img">
+                                <img src="/Assets/images/Screenshot 2026-06-19 153216.png" alt="Any Scale Event">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ BUILT FOR (event floor bg) ══ -->
+    <section class="nex-ideal">
+        <div class="nex-ideal-overlay"></div>
+        <div class="nex-ideal-inner container">
+
+            <h2 class="nex-ideal-title reveal">Built For<br>Any Organiser Running<br>A Structured Event.</h2>
+
+            <div class="nex-ideal-grid">
+
+                <div class="nex-ideal-card reveal">
+                    <div class="nex-ideal-img">
+                        <img src="/Assets/images/nexihibit-prod1.png" alt="Trade Fairs & Industry Conventions">
+                    </div>
+                    <p>Trade Fairs &amp; Industry Conventions</p>
+                </div>
+                
+                <div class="nex-ideal-card reveal reveal-delay-1">
+                    <div class="nex-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/nexhibit-business-summits.jpg" alt="Business & Investment Summits"> -->
+                        <img src="/Assets/images/nexihibit-prod2.png" alt="Trade Fairs & Industry Conventions">
+                    </div>
+                    <p>Business &amp; Investment Summits</p>
+                </div>
+                
+                <div class="nex-ideal-card reveal">
+                    <div class="nex-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/nexhibit-tech-expos.jpg" alt="Technology & Innovation Expos"> -->
+                        <img src="/Assets/images/nexihibit-prod3.png" alt="Trade Fairs & Industry Conventions">
+                    </div>
+                    <p>Technology &amp; Innovation Expos</p>
+                </div>
+                
+                <div class="nex-ideal-card reveal reveal-delay-1">
+                    <div class="nex-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/nexhibit-healthcare.jpg" alt="Healthcare & Medical Conventions"> -->
+                        <img src="/Assets/images/nexihibit-prod4.png" alt="Trade Fairs & Industry Conventions">
+                    </div>
+                    <p>Healthcare &amp; Medical Conventions</p>
+                </div>
+                
+                <div class="nex-ideal-card reveal">
+                    <div class="nex-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/nexhibit-education-fairs.jpg" alt="Education & Career Fairs"> -->
+                        <img src="/Assets/images/nexihibit-prod5.png" alt="Trade Fairs & Industry Conventions">
+                    </div>
+                    <p>Education &amp; Career Fairs</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ WHITE LABEL SPLIT ══ -->
+    <section class="nex-whitelabel">
+        <div class="nex-whitelabel-inner container">
+            <div class="nex-whitelabel-left reveal">
+                <h2>Your Event. Your Brand.<br>Your Data.</h2>
+                <p>White label is not just a feature, it is a philosophy. Attendees open the app and see your event. Exhibitors log in and see your identity.</p>
+            </div>
+            <div class="nex-whitelabel-right reveal reveal-delay-1">
+                <ul class="nex-checklist">
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Your Attendees Remember Your Event, Not The Platform That Ran It.
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Your Exhibitors Interact With Your Brand From First Contact To Follow-Up.
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Your Event Data Stays With You, Not With A Third-Party Platform.
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Your Sponsors See A Polished, Professional Digital Ecosystem.
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Your Identity Consistent Across Every Screen And Every Interaction.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ HOW IT WORKS ══ -->
+    <section class="nex-how">
+        <div class="nex-how-inner container">
+            <h2 class="nex-how-title reveal">From Setup To Follow-Up<br>Nexhibit Runs It All.</h2>
+            <div class="nex-how-grid">
+
+                <div class="nex-how-step reveal">
+                    <span class="nex-step-num">1</span>
+                    <h4>Set Up Your Event</h4>
+                    <p>Create The Event, Onboard Exhibitors And Configure Your Branded Platform.</p>
+                </div>
+
+                <div class="nex-how-step reveal reveal-delay-1">
+                    <span class="nex-step-num">2</span>
+                    <h4>Visitors Register</h4>
+                    <p>Attendees Register Online, Receive QR Badges And Browse Exhibitors.</p>
+                </div>
+
+                <div class="nex-how-step reveal reveal-delay-2">
+                    <span class="nex-step-num">3</span>
+                    <h4>During The Event</h4>
+                    <p>Meetings Happen, Leads Are Captured, Organiser Monitors Live Data.</p>
+                </div>
+
+                <div class="nex-how-step reveal reveal-delay-3">
+                    <span class="nex-step-num">4</span>
+                    <h4>After The Event</h4>
+                    <p>Exhibitors Have Lead Records. Organisers Have Analytics. All Data Is Yours.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA STRIP ══ -->
+    <div class="nex-cta-strip">
+        <div class="nex-cta-inner reveal">
+            <h3>Planning Your Next Event?</h3>
+            <p>See how Nexhibit works for your business.</p>
+            <a href="#contact" class="nex-cta-btn">Request A Demo</a>
+        </div>
+    </div>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="contact-section" id="contact">
+        <div class="contact-inner container">
+            <div class="contact-left">
+                <h2 class="reveal">Talk to our digital &amp; AI strategy experts</h2>
+                <p class="reveal">Let's discuss your next intelligent digital solution and how we can help your business grow.</p>
+                <div class="contact-info reveal">
+                    <a href="mailto:info@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@weblabsolutions.in
+                    </a>
+                    <a href="mailto:sales@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        sales@weblabsolutions.in
+                    </a>
+                    <a href="tel:+919885360007">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+                        +91 98853 60007
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-field"><label>Full Name *</label><input type="text" placeholder="Your full name" required /></div>
+                    <div class="form-field"><label>Email Address *</label><input type="email" placeholder="you@company.com" required /></div>
+                    <div class="form-field"><label>Phone Number</label><input type="tel" placeholder="+91 00000 00000" /></div>
+                    <div class="form-field">
+                        <label>I am interested in</label>
+                        <select>
+                            <option value="">Select a service</option>
+                            <option>Product Development</option>
+                            <option>Web Development</option>
+                            <option>Digital Growth &amp; Visibility</option>
+                            <option>Cloud Management</option>
+                            <option>Data Analytics</option>
+                        </select>
+                    </div>
+                    <div class="form-field"><label>Tell us about your need</label><textarea placeholder="Describe your project or challenge..."></textarea></div>
+                    <button type="submit" class="form-submit">
+                        Send Message
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="footer-inner container">
+            <div class="footer-brand footer-col">
+                <h5>About</h5>
+                <div class="footer-logo-text"><img src="/Assets/images/logo.png" alt="WEBLABS LOGO" height="50px" width="150px"></div>
+                <p>Building intelligent digital systems that help businesses grow</p>
+                <address>Door No: 8-2-686/DR, Plot No: 8, Road No: 12, Banjara Hills, Hyderabad, Telangana, 500034</address>
+            </div>
+            <div class="footer-col">
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="/pages/how-we-build.html">How We Build</a></li>
+                    <li><a href="/pages/industries.html">Industries</a></li>
+                    <li><a href="/pages/company.html">Company</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <ul>
+                    <li><a href="mailto:info@weblabsolutions.in">Email: info@weblabsolutions.in</a></li>
+                    <li><a href="mailto:sales@weblabsolutions.in">Email: sales@weblabsolutions.in</a></li>
+                    <li><a href="tel:+919885360007">Call: +91 98853 60007</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Copyright © 2026, All rights reserved. Weblabs.</p>
+            <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Sitemap</a></div>
+        </div>
+    </footer>
+
+    <script>
+        // ── Reveal on Scroll ──
+        const revealEls = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+            });
+        }, { threshold: 0.1 });
+        revealEls.forEach(el => revealObserver.observe(el));
+
+        // ── Mega Menu ──
+        const trigger = document.getElementById('whatWeDoTrigger');
+        const megaMenu = document.getElementById('megaMenu');
+        const megaItem = document.getElementById('whatWeDoItem');
+        const overlay  = document.getElementById('megaOverlay');
+        function openMega()  { megaItem.classList.add('open'); megaMenu.classList.add('open'); overlay.classList.add('open'); }
+        function closeMega() { megaItem.classList.remove('open'); megaMenu.classList.remove('open'); overlay.classList.remove('open'); }
+        trigger.addEventListener('click', e => { e.preventDefault(); megaItem.classList.contains('open') ? closeMega() : openMega(); });
+        overlay.addEventListener('click', closeMega);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMega(); });
+
+        // ── Capabilities Panel Toggle ──
+        document.querySelectorAll('.nex-cap-trigger').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetId = btn.dataset.target;
+                const panel    = document.getElementById(targetId);
+                const isActive = btn.classList.contains('active');
+                document.querySelectorAll('.nex-cap-trigger').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.nex-cap-panel').forEach(p => p.classList.remove('active'));
+                if (!isActive) {
+                    btn.classList.add('active');
+                    panel.classList.add('active');
+                    setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+                }
+            });
+        });
+
+        // ── Contact Form ──
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('.form-submit');
+            btn.innerHTML = 'Message Sent ✓'; btn.style.background = '#28a745'; btn.disabled = true;
+            setTimeout(() => { btn.innerHTML = `Send Message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>`; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
+        }
+    </script>
+</body>
+</html>

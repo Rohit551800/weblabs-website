@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Opsync — Weblabs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/opsync-styles.css">
+</head>
+
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav>
+        <a href="/" class="logo">
+            <img src="/Assets/images/logo.png" alt="Weblabs Logo" class="logo-img" height="55px">
+        </a>
+        <ul class="nav-links">
+            <li class="nav-item-mega" id="whatWeDoItem">
+                <a href="#" class="nav-link-trigger" id="whatWeDoTrigger">
+                    What We Do
+                </a>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-featured">
+                            <p class="mega-heading">Featured</p>
+                            <div class="mega-card">
+                                <div class="mega-card-img">
+                                    <img src="/Assets/images/mega-sporte-main-img.png" alt="SportE"
+                                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                                    <div class="mega-card-fallback">
+                                        <span class="mega-logo">S<span>PORT</span>E</span>
+                                    </div>
+                                </div>
+                                <div class="mega-card-footer">
+                                    <p>Simplifying sports venue booking for games,<br>events, and training sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Services</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/product_development.html">Product Development</a></li>
+                                <li><a href="/pages/web_development.html">Web Development</a></li>
+                                <li><a href="/pages/digital_growth&visibility.html">Digital Growth &amp; Visibility</a></li>
+                                <li><a href="/pages/cloud_management.html">Cloud Management</a></li>
+                                <li><a href="./data_analytics.html">Data Analytics</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-divider"></div>
+                        <div class="mega-col">
+                            <p class="mega-heading">Products</p>
+                            <ul class="mega-list">
+                                <li><a href="/pages/sporte.html">Sport E</a></li>
+                                <li><a href="/pages/nexihibit.html">Food'Afair</a></li>
+                                <li><a href="#">Sainik Welfare</a></li>
+                                <li><a href="/pages/opsync.html">CMP</a></li>
+                                <li><a href="#">CFP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="/pages/how-we-build.html">How We Build</a></li>
+            <li><a href="/pages/industries.html">Industries</a></li>
+            <li><a href="/pages/company.html">Company</a></li>
+        </ul>
+        <div class="cta"><a href="#contact">Contact us</a></div>
+    </nav>
+    <div class="mega-overlay" id="megaOverlay"></div>
+
+    <!-- ══ HERO ══ -->
+    <section class="hwb-hero">
+        <div class="hwb-hero-inner">
+            <span class="hwb-hero-eyebrow">Opsync</span>
+            <h1>Operations Management Built<br>For Growing Teams</h1>
+            <p>Opsync brings clarity to internal operations, giving teams a structured system to manage workflows, track tasks, and keep projects moving without the noise of scattered tools and manual processes.</p>
+            <a href="#contact" class="sp-hero-btn">Request A Demo</a>
+        </div>
+    </section>
+
+    <!-- ══ DASHBOARD MOCKUP ══ -->
+    <section class="ops-mockup">
+        <div class="ops-mockup-inner container">
+            <div class="ops-mockup-img reveal">
+                <img src="/Assets/images/opsync-hero.png" alt="Opsync Dashboard">
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ BRAND STRIP ══ -->
+    <section class="ops-brand-strip">
+        <div class="ops-brand-inner container">
+            <div class="ops-brand-logo reveal">
+                <div class="ops-logo-text">Opsync</div>
+            </div>
+            <p class="ops-brand-desc reveal reveal-delay-1">A cloud-based operations intelligence platform that connects every layer of a field-driven organisation, in real time.</p>
+        </div>
+    </section>
+
+    <!-- ══ THREE LAYERS CARDS ══ -->
+    <section class="ops-layers">
+        <div class="ops-layers-inner container">
+            <div class="ops-layers-grid">
+
+                <div class="ops-layer-card reveal">
+                    <h4>Execution Layer</h4>
+                    <p>Field teams log attendance, tasks and daily progress directly from mobile, instantly visible across the organisation.</p>
+                </div>
+
+                <div class="ops-layer-card reveal reveal-delay-1">
+                    <h4>Operational Control Layer</h4>
+                    <p>Project and site managers track planned vs actual across every site, issues surface before they become delays.</p>
+                </div>
+
+                <div class="ops-layer-card reveal reveal-delay-2">
+                    <h4>Strategic Decision Layer</h4>
+                    <p>Leadership sees financial status, project completion and risk, and acts on intelligence, not status reports.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ KEY CAPABILITIES — inline expandable ══ -->
+    <section class="ops-capabilities" id="ops-capabilities">
+        <div class="ops-cap-wrap container">
+
+            <div class="ops-cap-header reveal">
+                <h2>Key Capabilities</h2>
+                <p>Simple workflow. Powerful results.</p>
+            </div>
+
+            <!-- Trigger card -->
+            <div class="ops-cap-triggers">
+                <div class="ops-cap-trigger active" data-target="cap-intelligent-alerting">
+                    <div class="ops-cap-trigger-text">
+                        <h3>Intelligent Alerting</h3>
+                        <p>Issues are flagged automatically when thresholds are breached before delays happen.</p>
+                    </div>
+                    <div class="ops-cap-trigger-img">
+                        <img src="/Assets/images/Screenshot 2026-06-19 153216.png" alt="Intelligent Alerting">
+                    </div>
+                    <span class="ops-cap-toggle-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Expandable panel -->
+            <div class="ops-cap-panels">
+                <div class="ops-cap-panel active" id="cap-intelligent-alerting">
+                    <div class="ops-cap-panel-inner">
+
+                        <!-- Block 1: Mobile-First -->
+                        <div class="ops-inline-block ops-inline--blue-lightest">
+                            <div class="ops-inline-text">
+                                <h4>Mobile-First Field Reporting</h4>
+                                <p>Designed for real-world adoption, non-technical field workers pick it up fast.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/opsync-mobile.png" alt="Mobile Reporting"> -->
+                                <img src="/Assets/images/opsync-bg1.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                        <!-- Block 2: Live Cross-Site -->
+                        <div class="ops-inline-block ops-inline--blue-light">
+                            <div class="ops-inline-text">
+                                <h4>Live Cross-Site Visibility</h4>
+                                <p>See every site, every project, every team, without a single phone call.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/opsync-visibility.png" alt="Cross-Site Visibility"> -->
+                                <img src="/Assets/images/opsync-bg2.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                        <!-- Block 3: Intelligent Alerting -->
+                        <div class="ops-inline-block ops-inline--blue-mid">
+                            <div class="ops-inline-text">
+                                <h4>Intelligent Alerting</h4>
+                                <p>Problems flagged on the day they occur — not discovered in the next review meeting.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/opsync-alerting.png" alt="Intelligent Alerting"> -->
+                                <img src="/Assets/images/opsync-bg3.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                        <!-- Block 4: Centralised Documentation -->
+                        <div class="ops-inline-block ops-inline--blue-dark">
+                            <div class="ops-inline-text">
+                                <h4>Centralised Documentation</h4>
+                                <p>Work orders, safety certs, compliance records, one structured, searchable place.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/opsync-docs.png" alt="Documentation"> -->
+                                <img src="/Assets/images/opsync-bg4.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                        <!-- Block 5: Role-Based Access -->
+                        <div class="ops-inline-block ops-inline--blue-deeper">
+                            <div class="ops-inline-text">
+                                <h4>Role-Based Access</h4>
+                                <p>Field teams, managers and leadership each see exactly what their role requires.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <!-- ADD IMAGE: <img src="/Assets/images/opsync-roles.png" alt="Role-Based Access"> -->
+                                <img src="/Assets/images/opsync-bg5.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                        <!-- Block 6: Operational Memory -->
+                        <div class="ops-inline-block ops-inline--blue-darkest">
+                            <div class="ops-inline-text">
+                                <h4>Operational Memory</h4>
+                                <p>Every update and decision on permanent record, institutional knowledge that survives project ends.</p>
+                            </div>
+                            <div class="ops-inline-img">
+                                <img src="/Assets/images/opsync-bg6.png" alt="Operational Memory">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ BUILT FOR (field bg) ══ -->
+    <section class="ops-ideal">
+        <div class="ops-ideal-overlay"></div>
+        <div class="ops-ideal-inner container">
+
+            <h2 class="ops-ideal-title reveal">Built For Any Organisation<br>Where Work Happens In<br>The Field.</h2>
+
+            <div class="ops-ideal-grid">
+
+                <div class="ops-ideal-card reveal">
+                    <div class="ops-ideal-img">
+                        <img src="/Assets/images/opsync-prod1.png" alt="Construction">
+                    </div>
+                    <p>Construction &amp; Infrastructure</p>
+                </div>
+                
+                <div class="ops-ideal-card reveal reveal-delay-1">
+                    <div class="ops-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/utilities.jpg" alt="Utilities"> -->
+                        <img src="/Assets/images/opsync-prod2.png" alt="Construction">
+                    </div>
+                    <p>Utilities – Power, Water, Telecom</p>
+                </div>
+                
+                <div class="ops-ideal-card reveal">
+                    <div class="ops-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/manufacturing.jpg" alt="Manufacturing"> -->
+                        <img src="/Assets/images/opsync-prod3.png" alt="Construction">
+                    </div>
+                    <p>Manufacturing &amp; Industrial</p>
+                </div>
+                
+                <div class="ops-ideal-card reveal reveal-delay-1">
+                    <div class="ops-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/facilities.jpg" alt="Facilities Management"> -->
+                        <img src="/Assets/images/opsync-prod4.png" alt="Construction">
+                    </div>
+                    <p>Facilities Management</p>
+                </div>
+                
+                <div class="ops-ideal-card reveal">
+                    <div class="ops-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/infrastructure.jpg" alt="Infrastructure Maintenance"> -->
+                        <img src="/Assets/images/opsync-prod5.png" alt="Construction">
+                    </div>
+                    <p>Infrastructure Maintenance</p>
+                </div>
+                
+                <div class="ops-ideal-card reveal reveal-delay-1">
+                    <div class="ops-ideal-img">
+                        <!-- ADD IMAGE: <img src="/Assets/images/warehousing.jpg" alt="Warehousing"> -->
+                        <img src="/Assets/images/opsync-prod6.png" alt="Construction">
+                    </div>
+                    <p>Warehousing &amp; Logistics</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ WHITE LABEL SPLIT ══ -->
+    <section class="ops-whitelabel">
+        <div class="ops-whitelabel-inner container">
+            <div class="ops-whitelabel-left reveal">
+                <h2>Your Event. Your Brand.<br>Your Data.</h2>
+                <p>White label is not just a feature, it is a philosophy. Attendees open the app and see your event. Exhibitors log in and see your identity.</p>
+            </div>
+            <div class="ops-whitelabel-right reveal reveal-delay-1">
+                <ul class="ops-checklist">
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Multi-Site
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Enterprise Grade
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Mobile First
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Live Dashboards
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ HOW IT WORKS ══ -->
+    <section class="ops-how">
+        <div class="ops-how-inner container">
+            <h2 class="ops-how-title reveal">How It Works</h2>
+            <div class="ops-how-grid">
+
+                <div class="ops-how-step reveal">
+                    <span class="ops-step-num">1</span>
+                    <h4>Field Entry</h4>
+                    <p>Workers Log Data. Progress, Attendance And Milestones From Mobile — Instantly Synced.</p>
+                </div>
+
+                <div class="ops-how-step reveal reveal-delay-1">
+                    <span class="ops-step-num">2</span>
+                    <h4>Manager Review</h4>
+                    <p>Site Managers Track Planned Vs Actual In Real Time Across All Active Projects.</p>
+                </div>
+
+                <div class="ops-how-step reveal reveal-delay-2">
+                    <span class="ops-step-num">3</span>
+                    <h4>Smart Alerts</h4>
+                    <p>Issues Are Flagged Automatically When Thresholds Are Breached — Before Delays Happen.</p>
+                </div>
+
+                <div class="ops-how-step reveal reveal-delay-3">
+                    <span class="ops-step-num">4</span>
+                    <h4>Leadership Acts</h4>
+                    <p>Executives See Live Dashboards And Make Decisions — Not Status Calls.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA STRIP ══ -->
+    <div class="ops-cta-strip">
+        <div class="ops-cta-inner reveal">
+            <h3>Managing Operations Across Multiple Sites?</h3>
+            <p>Let's talk about how Opsync can give your organisation the connected visibility it needs to stay in control.</p>
+            <a href="#contact" class="ops-cta-btn">Request A Demo</a>
+        </div>
+    </div>
+
+    <!-- ══ CONTACT ══ -->
+    <section class="contact-section" id="contact">
+        <div class="contact-inner container">
+            <div class="contact-left">
+                <h2 class="reveal">Talk to our digital &amp; AI strategy experts</h2>
+                <p class="reveal">Let's discuss your next intelligent digital solution and how we can help your business grow.</p>
+                <div class="contact-info reveal">
+                    <a href="mailto:info@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@weblabsolutions.in
+                    </a>
+                    <a href="mailto:sales@weblabsolutions.in">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        sales@weblabsolutions.in
+                    </a>
+                    <a href="tel:+919885360007">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+                        +91 98853 60007
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-field"><label>Full Name *</label><input type="text" placeholder="Your full name" required /></div>
+                    <div class="form-field"><label>Email Address *</label><input type="email" placeholder="you@company.com" required /></div>
+                    <div class="form-field"><label>Phone Number</label><input type="tel" placeholder="+91 00000 00000" /></div>
+                    <div class="form-field">
+                        <label>I am interested in</label>
+                        <select>
+                            <option value="">Select a service</option>
+                            <option>Product Development</option>
+                            <option>Web Development</option>
+                            <option>Digital Growth &amp; Visibility</option>
+                            <option>Cloud Management</option>
+                            <option>Data Analytics</option>
+                        </select>
+                    </div>
+                    <div class="form-field"><label>Tell us about your need</label><textarea placeholder="Describe your project or challenge..."></textarea></div>
+                    <button type="submit" class="form-submit">
+                        Send Message
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="footer-inner container">
+            <div class="footer-brand footer-col">
+                <h5>About</h5>
+                <div class="footer-logo-text"><img src="/Assets/images/logo.png" alt="WEBLABS LOGO" height="50px" width="150px"></div>
+                <p>Building intelligent digital systems that help businesses grow</p>
+                <address>Door No: 8-2-686/DR, Plot No: 8, Road No: 12, Banjara Hills, Hyderabad, Telangana, 500034</address>
+            </div>
+            <div class="footer-col">
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="/pages/how-we-build.html">How We Build</a></li>
+                    <li><a href="/pages/industries.html">Industries</a></li>
+                    <li><a href="/pages/company.html">Company</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contact</h5>
+                <ul>
+                    <li><a href="mailto:info@weblabsolutions.in">Email: info@weblabsolutions.in</a></li>
+                    <li><a href="mailto:sales@weblabsolutions.in">Email: sales@weblabsolutions.in</a></li>
+                    <li><a href="tel:+919885360007">Call: +91 98853 60007</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>Copyright © 2026, All rights reserved. Weblabs.</p>
+            <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Sitemap</a></div>
+        </div>
+    </footer>
+
+    <script>
+        // ── Reveal on Scroll ──
+        const revealEls = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+            });
+        }, { threshold: 0.1 });
+        revealEls.forEach(el => revealObserver.observe(el));
+
+        // ── Mega Menu ──
+        const trigger = document.getElementById('whatWeDoTrigger');
+        const megaMenu = document.getElementById('megaMenu');
+        const megaItem = document.getElementById('whatWeDoItem');
+        const overlay  = document.getElementById('megaOverlay');
+        function openMega()  { megaItem.classList.add('open'); megaMenu.classList.add('open'); overlay.classList.add('open'); }
+        function closeMega() { megaItem.classList.remove('open'); megaMenu.classList.remove('open'); overlay.classList.remove('open'); }
+        trigger.addEventListener('click', e => { e.preventDefault(); megaItem.classList.contains('open') ? closeMega() : openMega(); });
+        overlay.addEventListener('click', closeMega);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMega(); });
+
+        // ── Capabilities Panel Toggle ──
+        document.querySelectorAll('.ops-cap-trigger').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetId = btn.dataset.target;
+                const panel    = document.getElementById(targetId);
+                const isActive = btn.classList.contains('active');
+                document.querySelectorAll('.ops-cap-trigger').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.ops-cap-panel').forEach(p => p.classList.remove('active'));
+                if (!isActive) {
+                    btn.classList.add('active');
+                    panel.classList.add('active');
+                    setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+                }
+            });
+        });
+
+        // ── Contact Form ──
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('.form-submit');
+            btn.innerHTML = 'Message Sent ✓'; btn.style.background = '#28a745'; btn.disabled = true;
+            setTimeout(() => { btn.innerHTML = `Send Message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>`; btn.style.background = ''; btn.disabled = false; e.target.reset(); }, 3000);
+        }
+    </script>
+</body>
+</html>
