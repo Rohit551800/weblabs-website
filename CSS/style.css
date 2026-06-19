@@ -1879,13 +1879,13 @@ footer {
 }
 
 .mega-card-img img {
-    transform: translate(+100%, +200%);
+    transform: translate(+10%, +200%);
     height: 40px;
     width: 352px;
-    -webkit-transform: translate(+100%, +200%);
-    -moz-transform: translate(+100%, +200%);
-    -ms-transform: translate(+100%, +200%);
-    -o-transform: translate(+100%, +200%);
+    -webkit-transform: translate(+10%, +200%);
+    -moz-transform: translate(+10%, +200%);
+    -ms-transform: translate(+10%, +200%);
+    -o-transform: translate(+10%, +200%);
 }
 
 .mega-card-fallback {
